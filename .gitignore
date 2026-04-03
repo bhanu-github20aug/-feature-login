@@ -1,6 +1,13 @@
-# Terraform ignore rules
+cat > .gitignore << 'EOF'
+# Terraform
 .terraform/
+.terraform.lock.hcl
 terraform.tfstate
 terraform.tfstate.backup
+*.tfstate
+*.tfstate.*
+*.exe
 crash.log
-*.tfvars
+override.tf
+override.tf.json
+EOF
