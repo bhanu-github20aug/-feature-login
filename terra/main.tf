@@ -13,3 +13,4 @@ resource "aws_instance" "basic_ec2" {
     Name = "Basic-Terraform-EC2"
   }
 }
+
